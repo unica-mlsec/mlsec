@@ -57,6 +57,25 @@ An ability to design and evaluate robust machine learning models with Python and
 8. [LLM Security (updated on Nov. 27, 2026)](slides/08-LLM-security.pdf)
 9. [AI Agents (Guest Lecture by Dr. Maura Pintor)](slides/09-AI-agents.pdf)
 
+**Hands-on tutorials**
+
+Machine learning:
+- [Train DNNs with SecML-Torch](https://secml-torch.readthedocs.io/en/latest/tutorials/01-introduction.html)
+- [Import Pre-trained Models](https://secml-torch.readthedocs.io/en/latest/tutorials/02-introduction.html)
+
+Evasion attacks:
+- [Targeted vs. Untargeted PGD attacks](https://secml-torch.readthedocs.io/en/latest/tutorials/03-evasion-attacks-introduction.html)
+- [PGD Attack with TensorBoard Tracking](https://secml-torch.readthedocs.io/en/latest/tutorials/04-pgd-tensorboard-tracking.html)
+- [Restarts and Ensembles: Evaluating Robustness with Multiple PGD Runs](https://secml-torch.readthedocs.io/en/latest/tutorials/05-multiple-random-inits.html)
+- [Defeating Zero Gradients: Using PGD with a Different Loss](https://secml-torch.readthedocs.io/en/latest/tutorials/06-pgd-with-custom-loss.html)
+- [Defeating Noisy Gradients: Using PGD with Expectation over Transformation (EoT)](https://secml-torch.readthedocs.io/en/latest/tutorials/07-adaptive-attacks.html)
+- [Adversarial Patch Attacks](https://secml-torch.readthedocs.io/en/latest/tutorials/08-patch-attacks-introduction.html)
+
+Other tutorials:
+- [Poisoning attacks](labs/06_poisoning_attacks.ipynb)
+- [Explainability](labs/07_explainability.ipynb)
+- [Privacy attacks](labs/08_privacy_attacks.ipynb)
+
 
 
 

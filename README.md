@@ -76,6 +76,9 @@ Other tutorials:
 - [Explainability](labs/07_explainability.ipynb)
 - [Privacy attacks](labs/08_privacy_attacks.ipynb)
 
+AI agents:
+- [Benchmarking agents](labs/agentdojo/agentdojo_demo.ipynb)
+
 
 
 

@@ -1,0 +1,14 @@
+name: agentdojo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - matplotlib
+  - pandas
+  - python-dotenv
+  - pip
+  - pip:
+      - agentdojo==0.1.35
+      # for the transformers_pi_detector defense, use instead:
+      # - agentdojo[transformers]==0.1.35
